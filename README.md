@@ -1,6 +1,6 @@
 # django_sprint4
 
-source .\\.venv\Scripts\activate
+source ./.venv/Scripts/activate
 
 cd blogicum
 
